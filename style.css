@@ -1,0 +1,15 @@
+#testecss {
+background-color: darkslateblue;/*para mudar a cor de traz do texto*/
+color:azure;/*cor da letra*/
+font-size: 20px;/*tamanho da letra*/
+text-align: center;/* centralizar o texto*/
+}
+
+
+#primeirocss {
+    background-color: darkslateblue;/*para mudar a cor de traz do texto*/
+    color:azure;/*cor da letra*/
+    font-size: 20px;/*tamanho da letra*/
+    text-align: center;/* centralizar o texto*/
+    }  
+    
